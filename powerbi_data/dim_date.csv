@@ -9841,3 +9841,7 @@ Date,Year,Quarter,Month_Num,Month_Name,Month_Short,Week,Day_Name,Day_Num,Is_Week
 2026-12-09,2026,Q4,12,December,Dec,50,Wednesday,9,0,1,2026-12,2026Q4,2020s
 2026-12-10,2026,Q4,12,December,Dec,50,Thursday,10,0,1,2026-12,2026Q4,2020s
 2026-12-11,2026,Q4,12,December,Dec,50,Friday,11,0,1,2026-12,2026Q4,2020s
+2026-12-12,2026,Q4,12,December,Dec,50,Saturday,12,1,0,2026-12,2026Q4,2020s
+2026-12-13,2026,Q4,12,December,Dec,50,Sunday,13,1,0,2026-12,2026Q4,2020s
+2026-12-14,2026,Q4,12,December,Dec,51,Monday,14,0,1,2026-12,2026Q4,2020s
+2026-12-15,2026,Q4,12,December,Dec,51,Tuesday,15,0,1,2026-12,2026Q4,2020s
